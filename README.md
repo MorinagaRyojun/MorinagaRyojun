@@ -1,11 +1,84 @@
-<h1 align="center">Hi 👋, I'm Ryojun Morinaga</h1>
-<h3 align="center">Developer from Chiang Mai, Thailand, interested in new technologies, studying Computer Science, Data Science, Deep learning, Artificial intelligence and Computer Vision.</h3>
-
-
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Ryojun%20Morinaga&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Developer%20%E2%80%A2%20AI%20%C2%B7%20Computer%20Vision%20%E2%80%A2%20Chiang%20Mai%2C%20Thailand&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Ryojun Morinaga" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/MorinagaRyojun">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=560&lines=Hi+%F0%9F%91%8B%2C+I'm+Ryojun+Morinaga;Full-stack+%26+AI+Developer;Deep+Learning+%E2%80%A2+Computer+Vision;Building+chatbots%2C+games+%26+web+apps" alt="Typing intro" />
+  </a>
+</p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/ryojun"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="ryojun" /></a></p><br><br>
+<p align="center">
+  <a href="https://x.com/Ryojun_TM"><img src="https://img.shields.io/badge/X-@Ryojun__TM-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/rtm_ryo"><img src="https://img.shields.io/badge/Instagram-rtm__ryo-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/tanyaboon-morinaga-45b849a5"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.buymeacoffee.com/ryojun"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+</p>
+
+---
+
+## 🧑‍💻 About me
+
+```yaml
+name:      Ryojun Morinaga
+location:  Chiang Mai, Thailand 🇹🇭
+studying:  [Computer Science, Data Science]
+interests: [Deep Learning, Artificial Intelligence, Computer Vision]
+building:  [Web apps, Chatbots, Real-time chat, Small games]
+motto:     "Always curious about new technologies"
+```
+
+## 🛠️ Tech stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,go,cs,php,html,css&perline=12" alt="Languages" />
+</p>
+
+**Frontend & Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vue,bootstrap,d3,nodejs,express,django,flask,mysql,firebase&perline=12" alt="Frontend and backend" />
+</p>
+
+**AI / Data / CV**
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&perline=12" alt="AI and data" />
+</p>
+
+**Cloud, DevOps & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,gcp,docker,linux,git,postman,selenium,unity,figma,xd,ps&perline=12" alt="Tools" />
+</p>
+
+## 🚀 Featured projects
+
+<table align="center">
+  <tr>
+    <td><a href="https://github.com/MorinagaRyojun/KM-ChatBot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MorinagaRyojun&repo=KM-ChatBot&theme=tokyonight&hide_border=true&card_width=400" alt="KM-ChatBot" /></a></td>
+    <td><a href="https://github.com/MorinagaRyojun/Foods-Attractiveness-Classification"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MorinagaRyojun&repo=Foods-Attractiveness-Classification&theme=tokyonight&hide_border=true&card_width=400" alt="Foods-Attractiveness-Classification" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/MorinagaRyojun/Go-Room-Booking-Service"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MorinagaRyojun&repo=Go-Room-Booking-Service&theme=tokyonight&hide_border=true&card_width=400" alt="Go-Room-Booking-Service" /></a></td>
+    <td><a href="https://github.com/MorinagaRyojun/Websocket-chat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MorinagaRyojun&repo=Websocket-chat&theme=tokyonight&hide_border=true&card_width=400" alt="Websocket-chat" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/MorinagaRyojun/Mini-Monopoly-Tiktok"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MorinagaRyojun&repo=Mini-Monopoly-Tiktok&theme=tokyonight&hide_border=true&card_width=400" alt="Mini-Monopoly-Tiktok" /></a></td>
+    <td><a href="https://github.com/MorinagaRyojun/chat-typing-challenge-python"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MorinagaRyojun&repo=chat-typing-challenge-python&theme=tokyonight&hide_border=true&card_width=400" alt="chat-typing-challenge-python" /></a></td>
+  </tr>
+</table>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MorinagaRyojun&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MorinagaRyojun&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MorinagaRyojun&theme=tokyonight&hide_border=true" alt="Streak" />
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="" />
+</p>
